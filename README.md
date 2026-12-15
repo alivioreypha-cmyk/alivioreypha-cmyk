@@ -52,4 +52,4 @@ Diagnostic accuracy research on autorefractometer repeatability — sensitivity,
 
 Open to collaborations, internship opportunities, or just talking about embedded systems and medical devices.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/muhammad-reypha-alivio-a22a532aa/)
