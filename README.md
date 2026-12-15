@@ -26,20 +26,24 @@ I spend most of my time building things that sit at the intersection of embedded
 
 ## 🛠️ Projects
 
-### 🌡️ ALKESTAPI — Non-Contact Infrared Thermometer
+### 🌡️ [ALKESTAPI](https://github.com/alivioreypha-cmyk/alkestapi) — Non-Contact Infrared Thermometer
 STM32-based medical thermometer using MLX90614 sensor with TFT ST7735 display. Includes custom KiCad PCB schematic and full HAL firmware.
 > `STM32` `HAL` `KiCad` `MLX90614` `C`
 
-### 🍳 Kitch-A — Kitchen Assistant App
+### 🍳 Kitch-A ([app](https://github.com/alivioreypha-cmyk/kitcha-app) · [backend](https://github.com/alivioreypha-cmyk/kitcha-backend)) — Kitchen Assistant App
 Flutter app with Node.js/Prisma backend on Railway + Supabase. Features barcode scanning via Open Food Facts API, shelf life tracking, and Gemini AI integration.
 > `Flutter` `Node.js` `Prisma` `PostgreSQL` `Gemini API`
 
-### 🔬 Skin Lesion Classifier
+### 🔬 [Skin Lesion Classifier](https://github.com/alivioreypha-cmyk/skin-lesion-classification)
 DenseNet-201 deep learning model trained on HAM10000 dataset (7 classes). Compared imbalanced vs DCGAN-balanced scenarios with 5-fold cross-validation. Includes Grad-CAM visualization.
 > `Python` `Keras` `DenseNet-201` `DCGAN` `Grad-CAM`
 
-### 🦴 FA-6500K Autorefractometer Study
-Diagnostic accuracy research on autorefractometer repeatability — sensitivity, specificity, CoR analysis across ~95 subjects.
+### 🩺 [EfloScan](https://github.com/alivioreypha-cmyk/efloscan) — Skin Lesion Morphology Detection
+Deep-learning prototype that detects skin lesion morphology (UKK) from photos, built as a learning tool for medical students in clinical rotation (dokter muda). Team project.
+> `Python` `PyTorch` `Deep Learning` `Web App`
+
+### 👁️ FA-6500K Autorefractometer Study
+Diagnostic accuracy research on autorefractometer repeatability — sensitivity, specificity, CoR analysis across ~95 subjects. *(Research study — no code repository.)*
 > `Medical Research` `ROC/AUC` `Diagnostic Accuracy`
 
 ---
